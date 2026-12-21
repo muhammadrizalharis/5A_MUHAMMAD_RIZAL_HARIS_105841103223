@@ -4,7 +4,7 @@ import numpy as np
 # -----------------------------
 # 1) CONFIG
 # -----------------------------
-CSV_PATH = "D:\\DATA_RIZAL\\KAMPUS\\SEMESTER_5\\MATHEMATICS_FOR_AI\\PROJECT_FINAL\\DATASET_ICAL.csv"  # ganti kalau nama file berbeda
+CSV_PATH = "DATASET_ICAL.csv"  # ganti kalau nama file berbeda
 X_COL = "studytime"
 Y_COL = "Y"
 
